@@ -80631,3 +80631,12 @@ ts_utc,ts_et,symbol,asset_class,session,action,reason,price,qty_or_notional,orde
 2026-12-31T01:53:06.275096+00:00,2026-12-30T20:53:05.588685-05:00,BTC/USD,crypto,24/7,HOLD,no_entry_signal,50917.726,,,50861.3973,51106.31876666667,41.491022117539835,,5,34.0,
 2026-12-31T01:53:06.275179+00:00,2026-12-30T20:53:05.588685-05:00,ETH/USD,crypto,24/7,HOLD,no_entry_signal,1641.245,,,1636.8827999999999,1639.4360666666666,55.184355046532566,,5,34.0,
 2026-12-31T01:53:06.275214+00:00,2026-12-30T20:53:05.588685-05:00,SOL/USD,crypto,24/7,HOLD,no_entry_signal,61.001,,,61.03959999999999,61.38147,36.07284961390356,,5,34.0,
+2026-12-31T08:40:06.708689+00:00,2026-12-31T03:40:06.575911-05:00,NVDA,stock,closed,HOLD,market_closed,,,,,,,,5,34.0,
+2026-12-31T08:40:06.708769+00:00,2026-12-31T03:40:06.575911-05:00,TSLA,stock,closed,HOLD,market_closed,,,,,,,,5,34.0,
+2026-12-31T08:40:06.708780+00:00,2026-12-31T03:40:06.575911-05:00,AMD,stock,closed,HOLD,market_closed,,,,,,,,5,34.0,
+2026-12-31T08:40:06.708787+00:00,2026-12-31T03:40:06.575911-05:00,PLTR,stock,closed,HOLD,market_closed,,,,,,,,5,34.0,
+2026-12-31T08:40:06.708795+00:00,2026-12-31T03:40:06.575911-05:00,MSTR,stock,closed,HOLD,market_closed,,,,,,,,5,34.0,
+2026-12-31T08:40:06.708801+00:00,2026-12-31T03:40:06.575911-05:00,DELL,stock,closed,HOLD,market_closed,,,,,,,,5,34.0,
+2026-12-31T08:40:06.797144+00:00,2026-12-31T03:40:06.575911-05:00,BTC/USD,crypto,24/7,ERROR,order_submission_failed,51294.7955,,,51230.8652,51162.85353333333,62.13961156580285,,5,34.0,"HTTP 403 on POST https://paper-api.alpaca.markets/v2/orders: {""code"":40310000,""message"":""cost basis must be \u003e= minimal amount of order 10""}"
+2026-12-31T08:40:06.815446+00:00,2026-12-31T03:40:06.575911-05:00,ETH/USD,crypto,24/7,ERROR,order_submission_failed,1646.315,,,1645.2758000000001,1644.3281,55.82178369117727,,5,34.0,"HTTP 403 on POST https://paper-api.alpaca.markets/v2/orders: {""code"":40310000,""message"":""cost basis must be \u003e= minimal amount of order 10""}"
+2026-12-31T08:40:06.834036+00:00,2026-12-31T03:40:06.575911-05:00,SOL/USD,crypto,24/7,ERROR,order_submission_failed,61.31065,,,61.210390000000004,61.17015333333334,55.846929202505,,5,34.0,"HTTP 403 on POST https://paper-api.alpaca.markets/v2/orders: {""code"":40310000,""message"":""cost basis must be \u003e= minimal amount of order 10""}"
